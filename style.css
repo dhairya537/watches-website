@@ -269,13 +269,13 @@ header {
 }
 .card-content button {
   padding: 1rem;
-  width: 7rem;
+  width: 9rem;
   border-radius: 0.3rem;
   cursor: pointer;
   margin-top: 1rem;
   background-color: #0a1d3c;
   color: white;
-  font-size: 1.2rem;
+  font-size: 1rem;
 }
 
 .section-four {
