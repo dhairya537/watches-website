@@ -103,7 +103,7 @@ header {
 
 .hero-img img {
   width: 100%;
-  max-width: 400px;
+  max-width: 430px;
 }
 
 .hero-content h1 {
@@ -184,7 +184,7 @@ header {
 
 .section-two-img img {
   width: 100%;
-  max-width: 450px;
+  max-width: 420px;
 }
 
 .section-inner {
@@ -199,7 +199,7 @@ header {
 }
 
 .content h1 {
-  font-size: 3.5rem;
+  font-size: 3rem;
   font-weight: 600;
   color: rgb(56, 54, 54);
 }
@@ -211,10 +211,10 @@ header {
 
 .content button {
   padding: 1rem;
-  width: 10rem;
+  width: 9rem;
   background-color: var(--dark-blue);
   color: var(--white);
-  font-size: 1.1rem;
+  font-size: 1rem;
   border-radius: 0.5rem;
   margin-top: 1.5rem;
   cursor: pointer;
@@ -426,7 +426,7 @@ header {
   padding-block: 2rem;
 }
 .content3-img img {
-  width: 35rem;
+  width: 28rem;
 }
 
 .heading3 h1 {
